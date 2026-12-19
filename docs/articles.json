@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:40:57.760803+09:00",
+ "updated_at": "2026-12-20T05:58:29.858994+09:00",
  "categories": [
   "行政・政治",
   "経済・企業",
@@ -20,31 +20,31 @@
  ],
  "weather": {
   "city": "秋田市",
-  "reported_at": "2026-12-19T17:00:00+09:00",
-  "updated_at": "2026-12-20T01:41:39.759808+09:00",
+  "reported_at": "2026-12-20T05:00:00+09:00",
+  "updated_at": "2026-12-20T05:58:53.896644+09:00",
   "days": [
    {
     "date": "2026-12-20",
-    "max": 1.6,
-    "min": -2.4,
-    "icon": "🌨",
-    "text": "くもり未明雪でふぶく",
-    "pop": 50,
+    "max": 2.1,
+    "min": -2.3,
+    "icon": "☁️",
+    "text": "くもり所により明け方雪",
+    "pop": 20,
     "official": true
    },
    {
     "date": "2026-12-21",
-    "max": 3.2,
-    "min": -4.5,
-    "icon": "☁️",
-    "text": "くもり",
-    "pop": null,
+    "max": 3.0,
+    "min": -4.0,
+    "icon": "🌤",
+    "text": "晴れ昼過ぎからくもり",
+    "pop": 20,
     "official": true
    },
    {
     "date": "2026-12-22",
-    "max": 7.2,
-    "min": -2.5,
+    "max": 4.9,
+    "min": -2.2,
     "icon": "☁️",
     "text": "くもり",
     "pop": 40,
@@ -52,8 +52,8 @@
    },
    {
     "date": "2026-12-23",
-    "max": 9.3,
-    "min": 2.2,
+    "max": 9.0,
+    "min": 2.4,
     "icon": "☁️",
     "text": "くもり",
     "pop": 40,
@@ -61,8 +61,8 @@
    },
    {
     "date": "2026-12-24",
-    "max": 9.7,
-    "min": 3.1,
+    "max": 9.2,
+    "min": 0.0,
     "icon": "☁️",
     "text": "くもり",
     "pop": 40,
@@ -70,8 +70,8 @@
    },
    {
     "date": "2026-12-25",
-    "max": 8.3,
-    "min": 1.2,
+    "max": 11.1,
+    "min": -2.1,
     "icon": "🌦",
     "text": "くもり一時雨か雪",
     "pop": 50,
@@ -79,8 +79,8 @@
    },
    {
     "date": "2026-12-26",
-    "max": 9.5,
-    "min": 0.6,
+    "max": 11.1,
+    "min": -2.0,
     "icon": "☁️",
     "text": "くもり",
     "pop": 60,
@@ -88,8 +88,8 @@
    },
    {
     "date": "2026-12-27",
-    "max": 2.3,
-    "min": -3.0,
+    "max": 0.3,
+    "min": -2.1,
     "icon": "🌨",
     "text": "にわか雪",
     "pop": 75,
@@ -97,8 +97,8 @@
    },
    {
     "date": "2026-12-28",
-    "max": 0.5,
-    "min": -4.0,
+    "max": 3.1,
+    "min": -0.4,
     "icon": "🌨",
     "text": "にわか雪",
     "pop": 76,
@@ -106,8 +106,8 @@
    },
    {
     "date": "2026-12-29",
-    "max": 2.5,
-    "min": -3.7,
+    "max": 3.5,
+    "min": -0.2,
     "icon": "🌨",
     "text": "にわか雪",
     "pop": 76,
@@ -115,16 +115,6 @@
    }
   ],
   "pops": [
-   {
-    "time": "2026-12-19T18:00",
-    "label": "18-24時",
-    "pop": 60
-   },
-   {
-    "time": "2026-12-20T00:00",
-    "label": "0-6時",
-    "pop": 50
-   },
    {
     "time": "2026-12-20T06:00",
     "label": "6-12時",
@@ -139,18 +129,38 @@
     "time": "2026-12-20T18:00",
     "label": "18-24時",
     "pop": 10
+   },
+   {
+    "time": "2026-12-21T00:00",
+    "label": "0-6時",
+    "pop": 10
+   },
+   {
+    "time": "2026-12-21T06:00",
+    "label": "6-12時",
+    "pop": 10
+   },
+   {
+    "time": "2026-12-21T12:00",
+    "label": "12-18時",
+    "pop": 20
+   },
+   {
+    "time": "2026-12-21T18:00",
+    "label": "18-24時",
+    "pop": 10
    }
   ],
   "link": "https://tenki.jp/forecast/2/8/3210/5201/"
  },
  "sources": [
+  "47NEWS",
   "AAB秋田朝日放送",
   "ABS秋田放送",
   "Dellows News",
   "Excite エキサイト",
   "FNNプライムオンライン",
   "Howl.Link",
-  "Infoseek",
   "Koubo",
   "NHK",
   "NHKニュース",
@@ -163,6 +173,7 @@
   "tenki.jp",
   "なびたび北東北",
   "ウォーカープラス",
+  "スポニチ Sponichi Annex",
   "ツーリズムメディアサービス",
   "テレ朝NEWS",
   "トラベラーズナビ",
@@ -195,24 +206,24 @@
  ],
  "count": 400,
  "digest": {
-  "headline": "福島第一原発の除染土再利用や県内の主要ニュース",
+  "headline": "福島第一原発事故の除染土が秋田市で搬入・再利用される",
   "points": [
    {
-    "text": "福島第一原発事故の除染で発生した土が秋田市の秋田合同庁舎に搬入され、再利用の取り組みが始まりました。",
+    "text": "福島第一原発事故の除染で生じた土が秋田市の秋田合同庁舎に搬入され、再利用の取り組みが始まりました。",
     "ids": [
      "d20b5dfacf9346dd",
      "ab09d2e74911eab5",
-     "9eaa448ad8f5f807"
+     "30ee06b562842207"
     ]
    },
    {
-    "text": "県議会は総額約45億円の一般会計補正予算案など46件を可決し、灯油購入への助成金も含まれています。",
+    "text": "県議会は最終日に本会議を開き、総額約45億円の一般会計補正予算案や灯油購入助成を含む46件を可決しました。",
     "ids": [
      "8e51f79d77eebaba"
     ]
    },
    {
-    "text": "大仙市の大曲企業団地にAIデータセンターが整備される予定で、2028年7月の開設を目指しています。",
+    "text": "大仙市の大曲企業団地にAIデータセンターが新設される計画が進められており、2028年夏頃の操業開始を目指しています。",
     "ids": [
      "b30f46b16cc23c80",
      "d37b39e745646ac7"
@@ -225,20 +236,67 @@
     ]
    },
    {
-    "text": "秋田県内では沿岸部を中心に強い風が吹き続き、秋田市や横手市などで建物被害や交通への影響が確認されています。",
+    "text": "秋田市内で回収された野鳥の死がいから、今シーズンで3例目となる高病原性鳥インフルエンザウイルスが検出されました。",
     "ids": [
-     "d7bcd7b4e25e1602",
-     "32eaee27cabca141"
+     "ff78cfd7008bda75"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-17T01:41:39.760748+09:00",
-  "generated_at": "2026-12-20T01:41:43.919463+09:00",
+  "from": "2026-12-17T05:58:53.897431+09:00",
+  "generated_at": "2026-12-20T05:58:55.275714+09:00",
   "article_count": 24,
-  "sig": "78ef957cd3a8"
+  "sig": "c5fda1843935"
  },
  "items": [
+  {
+   "id": "7075ab706f5a8ff1",
+   "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/20/gazo/20261219s10041000368000p.html",
+   "title_original": "「あっちこっちAぇ！ ちょっとひと息、Aぇ！時間 ～もっとAぇ！旅いきますねん～」で秋田県を旅したAぇ！groupの（左から）正門良規、末澤誠也、小島健、佐野晶哉 （C）ABCテレビ",
+   "source": "スポニチ Sponichi Annex",
+   "image": "https://www.sponichi.co.jp/entertainment/news/2026/12/20/jpeg/20261219s10041000368000p_view.webp",
+   "local": false,
+   "published": "2026-12-19T20:36:22+00:00",
+   "title_ja": "Aぇ!グループが秋田県を旅するテレビ番組が放送",
+   "summary_ja": "テレビ番組『あっちこっちAぇ！ ちょっとひと息、Aぇ！時間』で、正門良規・末澤誠也・小島健・佐野晶哉の4人が秋田県内を巡り、地域の魅力を紹介した模様が放送された。",
+   "category": "観光・イベント",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "9aadf2e64c5edabf",
+   "url": "https://www.yomiuri.co.jp/local/akita/news/20261219-GYTNT00169",
+   "title_original": "「金農旋風」前日譚映画化 パイロット版完成 秋田で初上映 成田監督本編へ意気込み",
+   "source": "読売新聞",
+   "image": "https://www.yomiuri.co.jp/media/2026/12/20261219-GYTNI00172-1.jpg?type=ogp",
+   "local": false,
+   "published": "2026-12-19T20:00:00+00:00",
+   "title_ja": "『金農旋風』前日譚映画、秋田で初上映",
+   "summary_ja": "『金農旋風』の前日譚映画のパイロット版が完成し、秋田で初上映された。成田監督は本編制作に向けた意気込みを語った。",
+   "category": "文化・芸能",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "3efec0883bf35b82",
+   "url": "https://tver.jp/episodes/epg53yqcex",
+   "title_original": "末澤が炊飯器を背負い秋田自慢の米を食す！秋田県の旅第３弾",
+   "source": "TVer",
+   "image": "",
+   "local": false,
+   "published": "2026-12-19T17:17:34+00:00",
+   "title_ja": "末澤、炊飯器で秋田産米を食す　旅第３弾放送",
+   "summary_ja": "末澤が炊飯器を背負い、秋田自慢の米を食べる様子が放送された。秋田県旅シリーズ第３弾として、地元の食文化を紹介した。",
+   "category": "観光・イベント",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 2
+  },
   {
    "id": "331b0828093e8474",
    "url": "https://www.sakigake.jp/news/article/20261219AK0052",
@@ -464,6 +522,22 @@
    "importance": 4
   },
   {
+   "id": "79ddb0fd187cae83",
+   "url": "https://news.yahoo.co.jp/articles/744ff28a9db52226ff89fa96a1c773501cdb50e2",
+   "title_original": "福島県内の除染で出た放射性濃度の低い除染土の一部 秋田県の国の出先機関で再利用（TUFテレビユー福島）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-23169699-tuf-000-4-thumb.jpg?exp=10800",
+   "local": false,
+   "published": "2026-12-19T08:48:17+00:00",
+   "title_ja": "福島の除染土が秋田の国の出先機関で再利用される",
+   "summary_ja": "福島県内の除染で出た放射性濃度の低い土の一部が、秋田県内の国の出先機関において再利用されました。",
+   "category": "行政・政治",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
    "id": "2c87ce2bee46f4ca",
    "url": "https://www.sakigake.jp/news/article/20261219AK0034",
    "title_original": "ハピネッツ、アウェーで茨城に敗れる 第３クオーターでミス重なり失速",
@@ -656,6 +730,38 @@
    "importance": 3
   },
   {
+   "id": "8848356586cc413c",
+   "url": "https://www2.nhk.or.jp/archives/articles/?id=C0060668",
+   "title_original": "４歳の記憶に残った空襲の夜",
+   "source": "NHK",
+   "image": "https://www.nhk.or.jp/archives/data/article/image/69315_1794380235_001.jpg",
+   "local": false,
+   "published": "2026-12-19T07:43:29+00:00",
+   "title_ja": "幼少期に経験した空襲の夜を振り返る",
+   "summary_ja": "戦時の記憶について、幼い頃の体験を通した当時の様子が語られています。",
+   "category": "文化・芸能",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 2
+  },
+  {
+   "id": "c609aec851b5f438",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94301",
+   "title_original": "福島除染土再生利用 秋田市の国の出先機関に",
+   "source": "NHKニュース",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94301/20261219de94301_E0000292956_1_l.jpg",
+   "local": false,
+   "published": "2026-12-19T07:36:00+00:00",
+   "title_ja": "福島除染土の再生利用が秋田市の国の機関へ",
+   "summary_ja": "福島県の除染で生じた土の再生利用に関連し、秋田市内にある国の出先機関での動きが伝えられています。",
+   "category": "行政・政治",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 4
+  },
+  {
    "id": "940c24fc9f7a9539",
    "url": "https://www.sakigake.jp/news/article/20261219AK0030",
    "title_original": "バスケ、アランマーレ秋田が山梨に勝利 Ｗリーグ２部、横手市でゲーム",
@@ -688,6 +794,22 @@
    "importance": 2
   },
   {
+   "id": "d60471ed9795f412",
+   "url": "https://kahoku.news/articles/JY77JUCC99KHN.html",
+   "title_original": "秋田市に除染土搬入 合同庁舎植え込みに再利用",
+   "source": "河北新報オンライン",
+   "image": "https://kahoku.news/images/2026/12/19/JY77JUCC99KHN/001_size7.jpg?timestamp=20261220055850",
+   "local": false,
+   "published": "2026-12-19T06:45:00+00:00",
+   "title_ja": "秋田市内の合同庁舎植え込みに除染土を搬入・再利用",
+   "summary_ja": "秋田市の合同庁舎の植え込みにおいて、除染土の再利用を目的とした搬入が行われました。",
+   "category": "行政・政治",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 4
+  },
+  {
    "id": "6d8f0678b7558b60",
    "url": "https://www.sakigake.jp/news/article/20261219AK0018",
    "title_original": "「復活のオーバーヘッド」に新聞部門最高賞 東北写真記者協会賞、仙台市で式典",
@@ -698,6 +820,38 @@
    "title_ja": "東北写真記者協会賞で秋田魁新報社の写真が最高賞を受賞",
    "summary_ja": "2026年の優れた報道写真・映像を表彰する東北写真記者協会賞の式典が仙台市で開かれ、秋田魁新報社の佐々木翔吾記者が撮影した「復活のオーバーヘッド」が新聞部門の最高賞に選ばれました。",
    "category": "文化・芸能",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "30ee06b562842207",
+   "url": "https://news.livedoor.com/topics/detail/33103386",
+   "title_original": "除染土の再利用秋田市でも 秋田合同庁舎の植え込みに 東京都外では3カ所目 (2026年12月19日掲載)",
+   "source": "ライブドアニュース",
+   "image": "",
+   "local": false,
+   "published": "2026-12-19T06:44:00+00:00",
+   "title_ja": "秋田市の合同庁舎で除染土の再利用を実施",
+   "summary_ja": "東京都外では3カ所目となる福島県の除染土の再利用が、秋田合同庁舎の植え込みで実施されました。",
+   "category": "行政・政治",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 4
+  },
+  {
+   "id": "325f72e9fbc46481",
+   "url": "https://www.47news.jp/15402539.html",
+   "title_original": "秋田県ミニバス、決勝カード決まる 男子が有浦—川尻、女子は雄物川—新山",
+   "source": "47NEWS",
+   "image": "https://img.cf.47news.jp/public/photo/9d20b1bd2c95da0dbffb2e871d47933f/photo.jpg",
+   "local": false,
+   "published": "2026-12-19T06:42:00+00:00",
+   "title_ja": "秋田県ミニバス大会、男女の決勝カードが決定",
+   "summary_ja": "秋田県ミニバスケットボール大会で決勝に進むチームが決まりました。男子は有浦と川尻、女子は雄物川と新山の対戦となります。頂点を目指す熱戦に注目が集まります。",
+   "category": "スポーツ",
    "area": "県全体",
    "kind": "news",
    "event_when": "",
@@ -6490,150 +6644,6 @@
    "title_ja": "秋田―台湾チャーター便が就航3周年 平均搭乗率89％と好調維持",
    "summary_ja": "秋田空港と台湾を結ぶチャーター便が就航から3年を迎えた。搭乗率は平均89％を超えて好調に推移している一方で、訪れた旅行客の秋田県内での滞在時間をどのように伸ばしていくかが今後の課題となっている。",
    "category": "観光・イベント",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "31d70396d4f1b4a1",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0019",
-   "title_original": "秋田市のＮＰＯ法人、高校に生理用品寄贈 生徒へ正しい知識啓発",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0019_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T06:00:00+00:00",
-   "title_ja": "秋田市のNPOが県内高校へ生理用品を寄贈 正しい知識啓発も推進",
-   "summary_ja": "秋田市のNPO法人が県内企業と協力し、高校生に生理用品を寄贈する取り組みを開始した。保管ケースには月経に関する助言を記載しており、生徒が正しい知識を身につけられるよう工夫を凝らしている。",
-   "category": "教育・子育て",
-   "area": "県全体",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "e583928f4c2225d0",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0013",
-   "title_original": "ハピネッツにサキホコレ１５０キロ贈呈 ＪＡ全農あきた",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0013_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T05:45:00+00:00",
-   "title_ja": "JA全農あきたが秋田ノーザンハピネッツへブランド米150キロを贈呈",
-   "summary_ja": "JA全農あきたは、プロバスケットボールBリーグの秋田ノーザンハピネッツに秋田県産米「サキホコレ」150キロを寄贈した。選手の食生活の支援と地元ブランド米の魅力を発信する目的で行われた。",
-   "category": "スポーツ",
-   "area": "県全体",
-   "kind": "news",
-   "event_when": "",
-   "importance": 2
-  },
-  {
-   "id": "105983d5f5e24842",
-   "url": "https://news.infoseek.co.jp/article/shokuhin_161507",
-   "title_original": "屋外で酒と料理を堪能 秋田屋 秋の「クラマルシェ」開催｜Infoseekニュース",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/shokuhin/shokuhin_161507_0-enlarge.jpg",
-   "local": false,
-   "published": "2026-12-11T05:19:29+00:00",
-   "title_ja": "秋田屋が秋の屋外マーケット『クラマルシェ』を開催",
-   "summary_ja": "秋田市の秋田屋が、秋の季節に合わせた屋外フードマーケット『クラマルシェ』を企画し、酒と料理を楽しめるイベントを開催します。詳細な開催日時は未公表です。",
-   "category": "観光・イベント",
-   "area": "中央",
-   "kind": "event",
-   "event_when": "",
-   "importance": 2
-  },
-  {
-   "id": "fd5c091a3328a8aa",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0016",
-   "title_original": "施策立案にマーケティング手法 能代市、新部署設置へ",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0016_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T04:55:00+00:00",
-   "title_ja": "能代市が新部署設置へ　施策立案に行政経営マーケティング導入",
-   "summary_ja": "能代市は、施策の企画立案にマーケティング手法を取り入れるため、来年度の組織機構改革案で「行政経営マーケティング推進室」などの新部署を設置する方針を市議会の委員会に示しました。",
-   "category": "行政・政治",
-   "area": "県北",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "d0bf3753422a83f1",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0012",
-   "title_original": "小坂町、上下水道料金値上げ案を撤回 「進め方に再検討要すと判断」",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0012_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T04:50:00+00:00",
-   "title_ja": "小坂町が上下水道料金の値上げ案を撤回　手続きの再検討が必要と判断",
-   "summary_ja": "小坂町議会12月定例会の本会議で、町は提出していた上下水道料金値上げに関する条例改正案を撤回しました。町は進め方について再度検討が必要だと判断したとしており、補正予算案などは可決されました。",
-   "category": "行政・政治",
-   "area": "県北",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "26bdda1a13d90750",
-   "url": "https://www.sakigake.jp/news/article/20261210AK0087",
-   "title_original": "農山漁村を撮影、貴重なフィルム２７万点寄贈 民俗学写真家・須藤さん（横手出身）",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/AK20261208G00041_l.jpg",
-   "local": true,
-   "published": "2026-12-11T04:30:00+00:00",
-   "title_ja": "横手市出身の写真家・須藤さん、農山漁村のフィルム27万点を寄贈",
-   "summary_ja": "横手市出身の民俗学写真家・須藤功さんが、昭和期以降に全国各地の農山漁村で撮影した写真フィルム約27万点を横手市立十文字図書館に寄贈しました。全国すべての都道府県を網羅した貴重な資料となります。",
-   "category": "文化・芸能",
-   "area": "県南",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "17f459dfd5cc03d4",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0023",
-   "title_original": "秋田公立美大、北郷理事長を再任へ 学長兼務、任期４年",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0023_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T04:20:00+00:00",
-   "title_ja": "秋田公立美大の北郷理事長が再任へ　学長も兼務、任期は来年4月から",
-   "summary_ja": "秋田公立美術大学は、任期満了に伴う次期理事長に現職の北郷悟理事長兼学長を選定し、秋田市長に任命を申請しました。理事長は学長も兼任し、新たな任期は来年4月1日からの4年間となります。",
-   "category": "教育・子育て",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "f6f394d4272f018e",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0022",
-   "title_original": "ヤクルト石山投手（秋田市出身） ７５００万円で契約更改、４５００万減",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0022_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T04:15:00+00:00",
-   "title_ja": "ヤクルトの秋田市出身・石山投手が契約更改　4500万減の7500万",
-   "summary_ja": "プロ野球ヤクルトで秋田市出身の石山投手が4500万円減となる年俸7500万円で契約更改を行いました。同球団では今季タイトルを獲得した岩田外野手も契約更改に臨み、倍増の年俸で更改を終えています。",
-   "category": "スポーツ",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 2
-  },
-  {
-   "id": "3556e298500d8f39",
-   "url": "https://www.sakigake.jp/news/article/20261211AK0020",
-   "title_original": "新スタジアム整備や外旭川まちづくり事業 秋田市議会の一般質問要旨（１０日）",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261211ak0020_01_l.jpg",
-   "local": true,
-   "published": "2026-12-11T03:50:00+00:00",
-   "title_ja": "秋田市議会一般質問で新スタジアムや外旭川まちづくり議論",
-   "summary_ja": "秋田市議会定例会の一般質問で、サッカーJ2ブラウブリッツ秋田の新しいスタジアム整備事業や、民間企業と連携した外旭川地区のまちづくり計画に関して議員による質問が行われました。",
-   "category": "行政・政治",
    "area": "中央",
    "kind": "news",
    "event_when": "",
