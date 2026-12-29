@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:50:32.557674+09:00",
+ "updated_at": "2026-12-29T10:35:13.055435+09:00",
  "categories": [
   "行政・政治",
   "経済・企業",
@@ -20,30 +20,30 @@
  ],
  "weather": {
   "city": "秋田市",
-  "reported_at": "2026-12-28T21:00:00+09:00",
-  "updated_at": "2026-12-29T00:52:30.433945+09:00",
+  "reported_at": "2026-12-29T05:00:00+09:00",
+  "updated_at": "2026-12-29T10:37:59.172659+09:00",
   "days": [
    {
     "date": "2026-12-29",
-    "max": 2.1,
+    "max": 2.2,
     "min": -1.4,
     "icon": "🌨",
-    "text": "くもり昼過ぎから雪でふぶく所により夜遅く雷を伴う",
-    "pop": 60,
+    "text": "くもり夕方から雪でふぶく所により夜遅く雷を伴う",
+    "pop": 80,
     "official": true
    },
    {
     "date": "2026-12-30",
-    "max": 1.3,
+    "max": 1.6,
     "min": -3.7,
     "icon": "🌨",
-    "text": "くもり時々雪でふぶく",
-    "pop": null,
+    "text": "くもり明け方まで雪でふぶく所により朝まで雷を伴う",
+    "pop": 60,
     "official": true
    },
    {
     "date": "2026-12-31",
-    "max": 6.5,
+    "max": 6.1,
     "min": -3.7,
     "icon": "☁️",
     "text": "くもり",
@@ -52,8 +52,8 @@
    },
    {
     "date": "2027-01-01",
-    "max": 4.0,
-    "min": -2.2,
+    "max": 4.2,
+    "min": -2.3,
     "icon": "☁️",
     "text": "くもり",
     "pop": 80,
@@ -61,7 +61,7 @@
    },
    {
     "date": "2027-01-02",
-    "max": -0.6,
+    "max": -0.5,
     "min": -2.3,
     "icon": "🌨",
     "text": "くもり時々雪",
@@ -70,8 +70,8 @@
    },
    {
     "date": "2027-01-03",
-    "max": 0.4,
-    "min": -2.0,
+    "max": 0.3,
+    "min": -2.2,
     "icon": "🌨",
     "text": "くもり時々雪",
     "pop": 70,
@@ -79,8 +79,8 @@
    },
    {
     "date": "2027-01-04",
-    "max": 1.9,
-    "min": -0.3,
+    "max": 0.8,
+    "min": -2.7,
     "icon": "🌨",
     "text": "くもり一時雪",
     "pop": 70,
@@ -88,47 +88,37 @@
    },
    {
     "date": "2027-01-05",
-    "max": 0.9,
-    "min": -0.3,
+    "max": 0.5,
+    "min": -3.4,
     "icon": "🌨",
     "text": "にわか雪",
-    "pop": 78,
+    "pop": 75,
     "official": false
    },
    {
     "date": "2027-01-06",
-    "max": 0.7,
-    "min": -10.0,
-    "icon": "🌨",
-    "text": "にわか雪",
-    "pop": 65,
-    "official": false
-   },
-   {
-    "date": "2027-01-07",
-    "max": 0.9,
+    "max": 0.5,
     "min": -10.0,
     "icon": "🌨",
     "text": "にわか雪",
     "pop": 67,
     "official": false
+   },
+   {
+    "date": "2027-01-07",
+    "max": -0.2,
+    "min": -10.0,
+    "icon": "🌨",
+    "text": "にわか雪",
+    "pop": 53,
+    "official": false
    }
   ],
   "pops": [
    {
-    "time": "2026-12-28T18:00",
-    "label": "18-24時",
-    "pop": 40
-   },
-   {
-    "time": "2026-12-29T00:00",
-    "label": "0-6時",
-    "pop": 40
-   },
-   {
     "time": "2026-12-29T06:00",
     "label": "6-12時",
-    "pop": 40
+    "pop": 30
    },
    {
     "time": "2026-12-29T12:00",
@@ -138,7 +128,27 @@
    {
     "time": "2026-12-29T18:00",
     "label": "18-24時",
+    "pop": 80
+   },
+   {
+    "time": "2026-12-30T00:00",
+    "label": "0-6時",
     "pop": 60
+   },
+   {
+    "time": "2026-12-30T06:00",
+    "label": "6-12時",
+    "pop": 40
+   },
+   {
+    "time": "2026-12-30T12:00",
+    "label": "12-18時",
+    "pop": 30
+   },
+   {
+    "time": "2026-12-30T18:00",
+    "label": "18-24時",
+    "pop": 10
    }
   ],
   "link": "https://tenki.jp/forecast/2/8/3210/5201/"
@@ -200,42 +210,219 @@
  ],
  "count": 400,
  "digest": {
-  "headline": "秋田市でまとまった雪と一斉除雪、ツキノワグマ注意報は終了へ",
+  "headline": "年始の大雪警戒や年末年始の体制整備、横手で原画展開幕",
   "points": [
    {
-    "text": "秋田市などで平年を超えるまとまった雪が降り、今季初の一斉除雪や交通機関への影響、各地での雪寄せが行われました。",
+    "text": "年始の1月1日から4日頃にかけて警報級の大雪のおそれがあり、秋田市など各地で積雪が続き除雪作業が行われています。",
     "ids": [
-     "991689a16628ae0a",
-     "3d16b35f1159244e",
-     "60b88c086fe68b86"
+     "995a64889948f28e",
+     "991689a16628ae0a"
     ]
    },
    {
-    "text": "秋田県は、クマの目撃件数が平年を下回っている状況を踏まえ、県内全域に発令しているツキノワグマ出没注意報を31日で終了すると決定しました。",
+    "text": "県は年末年始の救急医療体制をまとめたほか、県内全域に出しているツキノワグマ出没注意報を31日で終了すると決定しました。",
     "ids": [
+     "836a4b1f8f23f611",
      "9e12ac4cb778a658"
     ]
    },
    {
-    "text": "秋田魁新報社が選出した2026年の秋田十大ニュースが発表され、1位には菅元首相の政界引退が選ばれました。",
+    "text": "北都銀行が名称を変更するフィデア銀行の頭取に佐藤氏が就任するほか、秋田銀行が経営統合を進めるなど動きが見られます。",
     "ids": [
-     "1df32805ae0c46b7"
+     "0009f9e2112fbcd5",
+     "2df30d834181a394"
     ]
    },
    {
-    "text": "秋田県仙北市がデジタル分野で活躍する女性を対象とした2泊3日のモニターツアーの参加者を募集しています。",
+    "text": "横手市の増田まんが美術館では、少女漫画の草分けである花村えい子さんの原画展が開幕し、魅力的な作品世界を鑑賞できます。",
     "ids": [
-     "8b9b111d9a565e9f"
+     "3ac1fbc46320739f"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-26T00:52:30.434856+09:00",
-  "generated_at": "2026-12-29T00:52:35.509536+09:00",
+  "from": "2026-12-26T10:37:59.173509+09:00",
+  "generated_at": "2026-12-29T10:38:29.125665+09:00",
   "article_count": 24,
-  "sig": "5e5cd8a48e52"
+  "sig": "27f168718405"
  },
  "items": [
+  {
+   "id": "bdb6d167dc8cae89",
+   "url": "https://www.hokuu.co.jp/?p=48149",
+   "title_original": "官公庁で仕事納め 鍋谷市長、１年の頑張りたたえる 能代市",
+   "source": "北羽新報社",
+   "image": "",
+   "local": false,
+   "published": "2026-12-29T01:30:47+00:00",
+   "title_ja": "能代市役所で仕事納め 鍋谷市長が職員の労をねぎらう",
+   "summary_ja": "能代市の官公庁で仕事納めが行われ、鍋谷市長が職員に向けてこの1年間の努力をたたえる挨拶を行いました。年末を迎え、市役所では年内の業務が締めくくられました。",
+   "category": "行政・政治",
+   "area": "県北",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "8831da399d02257d",
+   "url": "https://www.sakigake.jp/news/article/20261229AK0003",
+   "title_original": "社説：水道料金値上げ 住民理解得る努力必要",
+   "source": "秋田魁新報電子版",
+   "image": "https://www.sakigake.jp/images/news-entry/20261229ak0003_01_l.jpg",
+   "local": false,
+   "published": "2026-12-29T00:47:00+00:00",
+   "title_ja": "水道料金の値上げ巡る社説 住民理解を得る取り組みを要求",
+   "summary_ja": "水道料金の値上げを進めるにあたり、行政や事業者は住民への丁寧な説明や理解を得る努力が必要であると訴える社説。",
+   "category": "行政・政治",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "f5a617d0a5349789",
+   "url": "https://www.sakigake.jp/news/article/20261228AK0016",
+   "title_original": "全国高校サッカー、明桜きょう初戦 大手前高松（香川）と、午後０時５分から",
+   "source": "秋田魁新報",
+   "image": "https://www.sakigake.jp/images/news-entry/20261228ak0016_01_l.jpg",
+   "local": true,
+   "published": "2026-12-29T00:30:00+00:00",
+   "title_ja": "全国高校サッカーで秋田代表の明桜が初戦 香川の大手前高松と対戦",
+   "summary_ja": "第105回全国高校サッカー選手権は29日に1回戦が行われ、秋田県代表の明桜が香川県代表の大手前高松と対戦する。3年ぶり7度目の出場となる明桜の戦いに期待がかかる。",
+   "category": "スポーツ",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "6124a5d232f8fb37",
+   "url": "https://www.sakigake.jp/news/article/20261228AK0026",
+   "title_original": "年末年始、イオンモール秋田で発熱患者に対応 秋田大、専用車両派遣しオンライン診療",
+   "source": "秋田魁新報",
+   "image": "https://www.sakigake.jp/images/news-entry/20261228ak0026_01_l.jpg",
+   "local": true,
+   "published": "2026-12-29T00:00:00+00:00",
+   "title_ja": "年末年始の発熱患者をオンライン診療 秋田大が専用車両を派遣",
+   "summary_ja": "秋田大学は、医療機関の休診が増える年末年始の発熱患者に対応するため、イオンモール秋田の駐車場に専用車両を派遣する。12月31日から1月3日の期間中、オンラインで受診機会を提供する。",
+   "category": "くらし・地域",
+   "area": "中央",
+   "kind": "event",
+   "event_when": "12月31日〜1月3日",
+   "importance": 3
+  },
+  {
+   "id": "836a4b1f8f23f611",
+   "url": "https://www.sakigake.jp/news/article/20261228AK0025",
+   "title_original": "年末年始の救急医療体制、秋田県まとめ １２月２９日～１月３日",
+   "source": "秋田魁新報",
+   "image": "https://www.sakigake.jp/images/ogp.png",
+   "local": true,
+   "published": "2026-12-28T23:30:00+00:00",
+   "title_ja": "年末年始の救急医療体制を周知 12月29日〜1月3日 秋田県",
+   "summary_ja": "秋田県は12月29日から1月3日までの年末年始における救急医療体制をまとめました。24時間対応する26箇所の救急告示病院をはじめ、各地区の当番医や休日夜間急患センター、発熱外来などで受診に対応します。",
+   "category": "行政・政治",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 4
+  },
+  {
+   "id": "3ac1fbc46320739f",
+   "url": "https://www.sakigake.jp/news/article/20261228AK0019",
+   "title_original": "愛らしい少女を繊細に、花村えい子さん原画展 横手市増田まんが美術館で開幕",
+   "source": "秋田魁新報",
+   "image": "https://www.sakigake.jp/images/news-entry/20261228ak0019_01_l.jpg",
+   "local": true,
+   "published": "2026-12-28T23:00:00+00:00",
+   "title_ja": "花村えい子さんの原画展が開幕 横手市の増田まんが美術館",
+   "summary_ja": "少女漫画の草分けとして知られる花村えい子さんの原画展が、横手市の増田まんが美術館で開幕しました。愛らしく繊細に描かれた少女漫画の原画などが展示され、その魅力的な作品世界を鑑賞できます。",
+   "category": "文化・芸能",
+   "area": "県南",
+   "kind": "event",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "995a64889948f28e",
+   "url": "https://news.yahoo.co.jp/articles/dc7d6594c18882441801ea5ea955235aa0257ee3",
+   "title_original": "【東北 大雪情報】青森・宮城・秋田・山形・宮城・福島の今後の雪は?新春1月1日〜4日頃に警報級の大雪・暴風雪のおそれ 天気予報（〜1月13日）・雪のシミュレーション（〜1月2日）掲載（ｔｙｓテレビ山口）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-23189153-tysv-000-4-view.jpg?exp=10800",
+   "local": false,
+   "published": "2026-12-28T22:43:31+00:00",
+   "title_ja": "年始の1月1日〜4日頃に警報級の大雪・暴風雪のおそれ 東北",
+   "summary_ja": "東北地方では、新春の1月1日から4日頃にかけて警報級の大雪や暴風雪となるおそれがあります。今後の気象情報や最新の天気予報、降雪シミュレーションに注意し、事前の備えを行うよう呼びかけています。",
+   "category": "天気・防災",
+   "area": "県全体",
+   "kind": "news",
+   "event_when": "",
+   "importance": 4
+  },
+  {
+   "id": "28b2f3b213a74a0f",
+   "url": "https://mainichi.jp/articles/20261224/k00/00m/310/127000c",
+   "title_original": "文豪が愛した温泉宿 戦禍逃れたどり着いた静寂 秋田・稲住温泉",
+   "source": "毎日新聞",
+   "image": "https://cdn.mainichi.jp/vol1/2026/12/24/20261224k0000m310178000p/0c10.jpg?1",
+   "local": false,
+   "published": "2026-12-28T22:15:00+00:00",
+   "title_ja": "文豪に愛された湯沢市の稲住温泉 静寂あふれる宿の魅力を紹介",
+   "summary_ja": "秋田県湯沢市にある歴史ある名湯「稲住温泉」を紹介する記事です。かつて文豪たちが戦禍を避けて訪れたとされる温泉宿であり、静かな環境のなかで過ごす特別なひとときの魅力が綴られています。",
+   "category": "観光・イベント",
+   "area": "県南",
+   "kind": "news",
+   "event_when": "",
+   "importance": 2
+  },
+  {
+   "id": "e2aef0d54f1a7e8f",
+   "url": "https://www.sakigake.jp/news/article/20261227AK0017",
+   "title_original": "年末年始、秋田の「お土産」定番・トレンドは？ ２０２６年注目商品も【ランキング】",
+   "source": "秋田魁新報",
+   "image": "https://www.sakigake.jp/images/news-entry/20261227ak0017_01_l.jpg",
+   "local": true,
+   "published": "2026-12-28T22:00:00+00:00",
+   "title_ja": "年末年始の秋田土産 定番や注目商品をランキング形式で紹介",
+   "summary_ja": "年末年始の帰省や旅行シーズンに合わせ、人気の秋田土産や注目の新商品がまとめられています。秋田市にある県産品プラザの販売データを基に、定番品から2026年のトレンド商品まで幅広く紹介されています。",
+   "category": "経済・企業",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "d6657195dcbe6a64",
+   "url": "https://www.hokuroku.co.jp/pages/51/detail=1/b_id=2443/r_id=11009",
+   "title_original": "除排雪中の事故に注意 大館市消防本部 安全対策の徹底求める 昨冬は２６人が死傷",
+   "source": "株式会社 北鹿新聞社",
+   "image": "https://www.hokuroku.co.jp/files/libs/8360/201909241311217234.jpg?1798508276",
+   "local": false,
+   "published": "2026-12-28T21:03:31+00:00",
+   "title_ja": "除排雪中の事故防止へ安全対策の徹底呼びかけ　大館市消防",
+   "summary_ja": "大館市消防本部は、昨シーズン市内で26人が死傷する事故が起きたことを踏まえ、除排雪作業における安全対策の徹底を呼びかけています。作業時の命綱着用など事前の備えを強く求めています。",
+   "category": "天気・防災",
+   "area": "県北",
+   "kind": "news",
+   "event_when": "",
+   "importance": 3
+  },
+  {
+   "id": "08a9f052b4556f6d",
+   "url": "https://www.walkerplus.com/article/1007139/image10054395.html",
+   "title_original": "画像2 / 5＞秋田・なまはげ館の楽しみ方ガイド！男鹿に代々伝わる、なまはげのお面が勢ぞろい！【コロナ対策情報付き】",
+   "source": "ウォーカープラス",
+   "image": "https://news.walkerplus.com/article/1007139/10054397_615.jpg",
+   "local": false,
+   "published": "2026-12-28T20:56:00+00:00",
+   "title_ja": "男鹿市のなまはげ館の魅力と見どころを紹介",
+   "summary_ja": "男鹿市に代々伝わる様々ななまはげのお面が展示されている、なまはげ館の楽しみ方を詳しく解説している。",
+   "category": "観光・イベント",
+   "area": "中央",
+   "kind": "news",
+   "event_when": "",
+   "importance": 2
+  },
   {
    "id": "8b9b111d9a565e9f",
    "url": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1389116&pid=15850065",
@@ -6459,182 +6646,6 @@
    "kind": "news",
    "event_when": "",
    "importance": 4
-  },
-  {
-   "id": "286d1aeacb84c2a5",
-   "url": "https://article.auone.jp/c6b1b6c8-1164-4fde-a30d-7d273a51f21f",
-   "title_original": "なぜプロスポーツチームが「こども食堂」を開設したのか…Bプレミア秋田が示す“勝敗だけじゃない”あり方",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/21/649229_w1200.webp",
-   "local": false,
-   "published": "2026-12-21T12:00:45+00:00",
-   "title_ja": "Bプレミア秋田のこども食堂開設の狙い",
-   "summary_ja": "プロバスケットボールチームがこども食堂を開設した背景や取り組みについて紹介している。勝敗以外の価値を追求するチームの地域貢献のあり方を示す話題。",
-   "category": "スポーツ",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "5b3b58fce83e404d",
-   "url": "https://news.yahoo.co.jp/articles/40d739c7f38a521e2804d31b44d9dbc7c7e932ef",
-   "title_original": "利用者減で巡回バス廃止、AIオンデマンド交通に切り替えへ 住民から期待の声寄せられる 秋田・井川町（秋田テレビ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90019170-akt-000-1-thumb.jpg?exp=10800",
-   "local": false,
-   "published": "2026-12-21T11:50:01+00:00",
-   "title_ja": "井川町、巡回バスからAIオンデマンド交通へ移行",
-   "summary_ja": "井川町では利用者減少に伴い従来の巡回バスを廃止し、AIを活用したオンデマンド交通へ切り替える。新しい移動手段の導入に対し、住民からは期待の声が寄せられている。",
-   "category": "行政・政治",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "09c991b067178730",
-   "url": "https://tver.jp/episodes/ep0oi2oxim",
-   "title_original": "県ミニバス大会 男子は有浦レッドサンダース（大館市）が連覇 女子は雄物川（横手市）が初優勝 全国へ 秋田",
-   "source": "TVer",
-   "image": "",
-   "local": false,
-   "published": "2026-12-21T11:46:44+00:00",
-   "title_ja": "県ミニバス大会、男女の優勝チームが決まる",
-   "summary_ja": "県内で行われたミニバスケットボール大会で、男子は有浦レッドサンダースが連覇を果たし、女子は雄物川が初優勝を飾りました。両チームは全国大会へ出場します。",
-   "category": "スポーツ",
-   "area": "県全体",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "ff26ddf914a02573",
-   "url": "http://www.excite.co.jp/news/article/akt_1507710754235613257",
-   "title_original": "大会中止やイベント内容変更など影響は方面に 一方で雪不足を楽しむ人たちも 秋田",
-   "source": "Excite エキサイト",
-   "image": "https://s.eximg.jp/exnews/feed/akt/55/akt_1507710754235613257/akt_1507710754235613257_1.jpg",
-   "local": false,
-   "published": "2026-12-21T11:44:00+00:00",
-   "title_ja": "雪不足により大会中止やイベント変更が相次ぐ",
-   "summary_ja": "雪不足の影響で、予定されていた大会の中止やイベント内容の変更など多方面へ影響が出ています。その一方で、限られた状況の中で雪を楽しむ人たちの姿も見られます。",
-   "category": "観光・イベント",
-   "area": "県全体",
-   "kind": "news",
-   "event_when": "",
-   "importance": 2
-  },
-  {
-   "id": "92e748d7a7cd015f",
-   "url": "https://news.yahoo.co.jp/articles/993ae5822b57c81e75bff31e5d004298a81ca6ba",
-   "title_original": "冬場の火災に注意 秋田県内の11月の火災件数、2025年の2倍超 住宅用火災警報器のメンテ呼びかけ（秋田テレビ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90019138-akt-000-1-thumb.jpg?exp=10800",
-   "local": false,
-   "published": "2026-12-21T11:24:01+00:00",
-   "title_ja": "秋田県内で11月の火災が急増、警報器の点検を呼びかけ",
-   "summary_ja": "県内における11月の火災件数が前年の2倍を超える水準となりました。これを受けて関係機関では、冬場に向けた住宅用火災警報器の適切なメンテナンスと火の元への十分な注意を呼びかけています。",
-   "category": "天気・防災",
-   "area": "県全体",
-   "kind": "news",
-   "event_when": "",
-   "importance": 4
-  },
-  {
-   "id": "30136b7faa4adf72",
-   "url": "https://www.sakigake.jp/news/article/20261221AK0021",
-   "title_original": "仙北市で「児童生徒県南美術展」 県南の小中学校７５校の作品ずらり！ 【特賞受賞者一覧あり】",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/AK20261215G00034_l.jpg",
-   "local": true,
-   "published": "2026-12-21T10:45:00+00:00",
-   "title_ja": "仙北市で県南小中学生作品が展示される美術展",
-   "summary_ja": "仙北市の角館町平福記念美術館で、第49回児童生徒県南美術展が開催中です。県南部の小中学校75校から選ばれた絵画や工作など987点が並び、来年1月24日まで公開されます。多彩な作品がずらりと並び、地域の子どもたちの創造力が光ります。",
-   "category": "観光・イベント",
-   "area": "県北",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "06b24fac6925cdec",
-   "url": "https://www.aab-tv.co.jp/news/aabnews-26122115130091",
-   "title_original": "防災士を目指す小学５年生資格試験に挑戦！防災にかける思いとは",
-   "source": "AAB秋田朝日放送",
-   "image": "https://www.aab-tv.co.jp/news_thumb/2026122115130012891.jpg",
-   "local": true,
-   "published": "2026-12-21T10:18:35+00:00",
-   "title_ja": "秋田市雄和の小学5年生が防災士資格試験に挑戦",
-   "summary_ja": "秋田市雄和に住む11歳の高橋叶さんが、防災士養成講座で資格試験に挑みました。家族や地域を守りたい思いを語り、講座は12日と13日に実施されました。大人も感心する熱意を見せました。",
-   "category": "教育・子育て",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 2
-  },
-  {
-   "id": "e608caea6ca3143b",
-   "url": "https://www.aab-tv.co.jp/news/aabnews-26122115480087",
-   "title_original": "季節ハタハタの水揚げは？ 日に日に増えるも少なく…あきらめの声も",
-   "source": "AAB秋田朝日放送",
-   "image": "https://www.aab-tv.co.jp/news_thumb/2026122115480012887.jpg",
-   "local": true,
-   "published": "2026-12-21T10:17:31+00:00",
-   "title_ja": "男鹿市で季節ハタハタの水揚げが減少、漁師にあきらめの声",
-   "summary_ja": "冬の味覚・季節ハタハタの水揚げが各地で少しずつ増えているものの、男鹿市北浦の漁師は網に小魚が多くかかり、期待通りの漁獲が難しいと語っています。今後の漁業への影響が懸念されています。",
-   "category": "グルメ・農林水産",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 2
-  },
-  {
-   "id": "712374de1c38d041",
-   "url": "https://www.aab-tv.co.jp/news/aabnews-26122116250090",
-   "title_original": "富山県のトナミ醤油を誘致企業に認定 操業停止の缶詰工場を事業承継",
-   "source": "AAB秋田朝日放送",
-   "image": "https://www.aab-tv.co.jp/news_thumb/2026122116250012890.jpg",
-   "local": true,
-   "published": "2026-12-21T10:17:14+00:00",
-   "title_ja": "由利本荘の缶詰工場、トナミ醤油の事業承継で再始動",
-   "summary_ja": "一度操業停止した由利本荘市の缶詰工場が、富山県のトナミ醤油の事業承継により再び稼働を開始しました。トナミ醤油は今年度、秋田県の誘致企業として10件目に認定され、地域の雇用創出が期待されています。",
-   "category": "経済・企業",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "0f5e329bd14eb034",
-   "url": "https://www.sakigake.jp/news/article/20261221AK0024",
-   "title_original": "しょうゆ、みそ製造販売のトナミ醤油（富山県） 秋田県が誘致企業に認定",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/AK20261221G00026_l.jpg",
-   "local": true,
-   "published": "2026-12-21T10:10:00+00:00",
-   "title_ja": "富山県のトナミ醤油を秋田県の誘致企業に認定",
-   "summary_ja": "富山県の醤油・味噌製造販売会社が秋田県の誘致企業に認定されました。今年1月に倒産した由利本荘市内の工場の跡地を取得し、夏から缶詰工場として稼働しています。",
-   "category": "経済・企業",
-   "area": "中央",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
-  },
-  {
-   "id": "32a3da6ad95fc006",
-   "url": "https://www.sakigake.jp/news/article/20261221AK0019",
-   "title_original": "大館市・大館神明社、大絵馬をかけ替え 午から未、一足早く新年の訪れ告げる",
-   "source": "秋田魁新報",
-   "image": "https://www.sakigake.jp/images/news-entry/20261221ak0019_01_l.jpg",
-   "local": true,
-   "published": "2026-12-21T09:14:48+00:00",
-   "title_ja": "大館神明社で大絵馬が干支の「未」にかけ替え",
-   "summary_ja": "大館市の大館神明社で境内にある大絵馬がかけ替えられ、今年の午から来年の未へと引き継がれました。訪れた子どもたちが一足早い新年の雰囲気を楽しんでいます。",
-   "category": "文化・芸能",
-   "area": "県北",
-   "kind": "news",
-   "event_when": "",
-   "importance": 3
   }
  ]
 }
